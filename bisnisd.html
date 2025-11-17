@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<!-- head untuk informasi yg ga bakal muncul di websitenya  --> 
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LOCELCA Donuts</title>
+<link rel="stylesheet" type="text/css" href="donat.css"> <!-- ini buat nyambungin ke css nya -->
+</head> <!-- selalu ditutup dengan "/" -->
+<body>
+
+
+<header class="halaman-layoutheader"> <!-- header itu bagian atas website nya -->
+
+  <div class="tempatlogotext"> 
+    <!-- div buat gabungin elemen, class buat nyambungin ke css nya biar bisa dihias-->
+    <img src="image\logo.JPG" alt="Logo LOCELCA">
+    <!-- buat masukin gambar -->
+    <h3>LOCELCA DONUTS<br>Fresh & Sweet Everyday</h3> <!-- buat judul atau subjudul -->
+  </div>
+
+  <nav> <!-- biar bisa pindah halaman kalo dipencet-->
+      <ul> <!-- buat list yg beranda,menu dll -->
+        <li><a href="#beranda">Beranda</a></li> <!-- li buat item yg ada di list apa aja, a buat pindah" halaman nya-->
+        <li><a href="#tentangkamit">Tentang kami</a></li>
+        <li><a href="#menu">Menu Donat</a></li>
+        <li><a href="#promo">Promo</a></li>
+        <li><a href="#biayaadministrasi">Biaya Administrasi</a></li>
+      </ul>
+  </nav>
+
+</header>
+
+
+<article> <!-- buat bedain bagian di halaman-->
+
+<div class="halamansatu" id="beranda"> <!-- id buat nge scroll/[indah ke bagian tertenu di halaman nya--> 
+    <div class="halaman1-konten">
+        <h1>LOCELCA DONUTS</h1> <!-- h1 buat nulis judulnya-->
+        <p>Donat lembut, manis, dan selalu fresh setiap hari!</p> <!-- p buat nulis teks didalemnya-->
+        <button class="btn-pesan">Pesan Sekarang</button> <!-- button tu tombol yg bisa di klik untuk bisa pindah halaman-->
+        <!-- btn itu singkatan dr button, ditaruh di class biar bagian "pesan nya bisa di desain di css-->
+    </div>
+</div>
+
+  <div class="halamandua" id="tentang kami">
+    <div class="page1">
+      <img src="image\donat6.JPEG" alt="Donat Segar LOCELCA">
+    </div>
+    <div class="page2">
+      <p> <!-- p buat nulis teks nya--> 
+        Selamat datang di <strong>LOCELCA Donuts</strong>!<br> <!-- strong cuma biar tulisan nya bold, br biar teks nya turun (enter) -->
+        Kami menyajikan donat segar setiap hari, dengan varian klasik yang tak lekang oleh waktu dan kreasi unik yang selalu mengejutkan lidah. Setiap donat dipanggang atau digoreng sesuai resep terbaik, sehingga empuk di dalam dan renyah di luar. Nuansa pastel pink dan coklat yang hangat di toko kami menambah pengalaman manis setiap kunjungan. Dari topping manis hingga isian lembut, setiap gigitan adalah kombinasi sempurna rasa dan tekstur. Jangan lewatkan menu spesial kami yang berubah setiap minggu, dirancang untuk membuat hari-harimu lebih berwarna dan menyenangkan. Segera pesan donat favoritmu sekarang dan rasakan sendiri kenikmatan yang hanya bisa ditemukan di LOCELCA!
+      </p>
+    </div>
+  </div>
+
+  <div class="halamantiga" id="menu">
+    <!-- Judul menu -->
+    <div style="max-width:1200px;margin:30px auto;padding:0 20px;"> <!-- style buat ngasi ukuran wawrna dll tanpa hrs ke css-->
+      <h2 style="color:#d14b7a;text-align:center;margin-bottom:18px;">Menu Favorit LOCELCA</h2>  <!-- h2 situ sub judul-->
+      <div class="menu-grid"> <!-- menu grid buat bikin kotaknya ada 3 biar rapih jd pake grid -->
+        <div class="donut-card">
+          <img src="image\coklat.JPEG">
+          <h4>Chocolate Dream</h4> <!-- subjudul juga tapi lebih kecil-->
+          <p>Donat lembut dengan siraman coklat Belgia.</p>
+          <div class="price">Rp 18.000</div>
+        </div>
+
+        <div class="donut-card">
+          <img src="image\stroberi.JPEG" alt="Strawberry Bliss">
+          <h4>Strawberry Bliss</h4>
+          <p>Topping selai stroberi segar + glaze.</p>
+          <div class="price">Rp 20.000</div>
+        </div>
+
+        <div class="donut-card">
+          <img src="image\matcha.JPEG" alt="Matcha">
+          <h4>Matcha</h4>
+          <p>Donat tabur matcha, cocok untuk anak muda.</p>
+          <div class="price">Rp 15.000</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="halamanempat" id="promo">
+    <div style="max-width:1200px;margin:0 auto;padding:30px;"> <!-- pake style biar ga bolak balik ke css, guna nya buat ngehias juga-->
+      <div class="promo-box">
+        <h2>PROMO SPESIAL</h2>
+        <p>Beli 5 donat gratis 1 (Semua varian). Follow instagram kami @locelca.donuts</p>
+      </div>
+    </div>
+  </div>
+
+</article>
+
+
+<section id="biayaadministrasi" style="padding:40px 0;background: linear-gradient(180deg,#fff8f2,#fffaf6);">
+  <div style="max-width:900px;margin:0 auto;padding:0 20px;">
+
+    <h2 style="color:#d14b7a;text-align:center;margin-bottom:18px;">Biaya Administrasi</h2>
+
+    <div class="admin-wrapper">
+      <div class="halaman-admin" onchange="hitung"> <!-- onchange digunakan untuk memnggil function, hitung adalah nama function -->
+        <h2>Biaya administrasi</h2>
+
+        <label>Nama cust:</label>
+        <input type="text" name="nama" id="nama"><br> <!--kalo pake javascript sebenernya "name" tidak diperlukan karna javascript menggunakan "id"-->
+        <label>Model barang:</label>
+        <input type="text" name="model" id="model"><br>
+        <label>Qty:</label>
+        <input type="text" name="qty" id="qty"><br>
+        <label>Harga:</label>
+        <input type="text" name="harga" id="harga"><br>
+
+        <p>hasil :<span id="hasil"></span></p>
+
+        <button type="button" onclick="hitung()">Proses</button><!-- onclick digunakan untuk aksi ketika tombol di klik akan memanggil apa, contoh memanggil function , yang dpanggil adalah nama function , hitung() -->
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<footer style="text-align:center;padding:14px;background:#fff;"> <!-- footer itu bagian paling akhir, bisa dipake buat nambahin informasi kecil (kayak ig sama fb)-->
+  <div class="footer-social">
+      <img src="image\instagram.JPEG" alt="Instagram :">
+      <span>@locelca.donuts</span> <!--  span dapet dari youtube, berguna utk ngestyle sebagian kecil teks, mirip mirip sama "div" tp klo div itu cakupan nya lebih besar-->
+    
+      <img src="image\facebook.png" alt="Facebook :">
+      <span>@locelca.donuts - rachel 04, lovely 21, vanesssa 20 XI.5</span>
+  </div>
+</footer>
+
+</body>
+</html>

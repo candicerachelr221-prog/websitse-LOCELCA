@@ -1,0 +1,222 @@
+*{
+  margin: 0px; /* margin buat ngukur bagian kotak putih yg diatas, kalo angka nya semakin tinggi maka kotak nya juga akan membesar*/
+  padding: 0px; /* padding buat ngukur jarak antar teks nya, semakin tinggi nilai nya maka akan semakin jauh*/
+  box-sizing: border-box; /* biar lebih gampang buat ngukur ukuran elemen nya*/ 
+}
+html{
+  scroll-behavior: smooth; /* ini biar scroll nya smooth, ga patah"*/
+}
+body{
+  background-color: whitesmoke; /* ngasih warna di cakground biar bagus*/
+  font-family: Arial, sans-serif; /* biar tulisan nya bisa ganti" font */
+}
+.tempatlogotext{ /* pake "." buat manggil si tempatlogotext dari si html biar text nya bisa dihias lebih rapih*/
+  font-family: Bahnschrift; /* ini font nya bebas (sama kaya yg tadi)*/
+  font-size: 15px; /* ini ukuran font nya mau berapa, disesuain sama gambar */
+  display: flex; /* buat nentuin text nya bakal muncul dimana (bisa disamping logo, bisa dibawah) itu semua nya ditentuin sama display*/
+  align-items:center;  /* ini buat ngatur text nya, bisa rata kanan kiri, bisa kiri/kanan, bisa juga ditengah */
+}
+.tempatlogotext img{ /* yg ini ada kata "img" nya soalnya mau ngatur posisi sama ukuran foto nya*/
+  width: 70px;  /* buat ukuran foto nya, lebar nya seberapa*/
+  height: 70px; /* buat ukur foto juga, tp ini tinggi fotonya berapa*/
+  margin-right: 15px; /* ngasih jarak antara elemen ini sama elemen luarnya (jadi ngasih jarak antar foto sama tulisan di sebelah nya)*/
+}
+.tempatlogotext h3{ /*h3 karna mau ganti font nya subjudul */
+  font-family: Bahnschrift;
+}
+nav ul{
+  display: flex; /* buat nentuin posisi teks, klo pake "flex" nanti teks nya berjejer ke samping tp klo pake nya "block" text nya berjejer keatas */
+  list-style: none; /* ini ngasih kaya angka/buletan gitu di depan teks nya, jadi kaya semisal mau dibuat poin" itu bisa pake bulet di depan teks nya, atau nomor,tp disini gaush pake soalnya lebih bagus gapake */
+  gap: 125px; /* ini ngasih jarak antar teks yg "beranda,tentang kami,promo,dll" biar ga terlalu deket. semakin gede angka nya maka semakin jauh jarak nya*/
+}
+nav ul li a{ /* yg ini bener" nentuin teks nya kaya ukuran,font nya apa, warna nya apa*/
+  font-family: Bahnschrift;
+  text-decoration: none; /* ini buat ngasih kaya garis gitu di teks nya, tp karna disini pakenya none jadinya gaada garis sama sekali. (bisa pake underline kalo mau ada garis bawah nya )*/
+  font-size: 17px;
+  padding: 8px 12px;
+  color: #333; /* ini buat ngasih warna di teks nya, disini bisa ngasih warna langsung kaya "black" atau pake kode warna (bisa cari di google buat kode warnanya)*/
+}
+
+.halaman-layoutheader{
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /*ngatur posisi teks juga */
+  position: fixed; /* ngatur posisi teks nya, krn disini pake fixed, jadi nanti kalo di scroll dia akan ttp ada dan ga ilang*/
+  top: 0; /* biar ttp diatas*/
+  background-color: white;
+  margin: 0 auto;
+  width: 100%;
+  padding: 10px 20px;
+}
+.halamansatu{
+    width: 100%;
+    height: 500px;
+    background-color: #ffeaea; /* soft pink */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center; /* mirip kaya align items, ngatur rata kanan kiri teks gitu jg cmn ini secara vertikal */
+}
+
+.halaman1-konten{
+    background-color: rgba(255, 255, 255, 0.7); /* putih transparan */
+    padding: 30px 60px;
+    border-radius: 15px; /* biar sudut kotak nya melengkung biar lebih bagus*/
+    box-shadow: 0px 2px 5px rgb(0,0,0,0.3); /* ngasih bayangan dibagian luar kotak biar lebih bagus*/
+}
+
+.halaman1-konten h1{
+    font-size: 40px;
+    font-family: Bahnschrift;
+    color: #a85738;
+}
+
+.halaman1-konten p{
+    margin-top: 10px; /* ngatur jarak sama teks diatas, makin gede angka nya makin jauh jaraknya*/
+    font-size: 20px;
+    color: #6a3b28;
+}
+
+.btn-pesan{
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #ff7597;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer; /* ini yg biar kalo mouse diarahin ke elemen nya bakal ada pointer nya jadi ga polosan */
+    font-weight: bold; /*nhgatur seberapa tebel font nya*/
+}
+
+.btn-pesan:hover{
+    background-color: #ff587e;
+}
+.halamandua{
+  width: 100%;
+  height: 650px;
+  display: flex;
+  background-color: darkred; 
+}
+.halamantiga{
+  width: 100%;
+  height: 650px;
+  background-color: gray;
+}
+
+.halamandua .page1{
+  width:50%;
+  height: 600px;
+  background-color: black;
+  padding: 100px 150px;
+  box-sizing: border-box;
+}
+.halamandua .page2{
+  width:50%;
+  height: 600px;
+  background-color: white;
+  padding: 100px 0px;
+  box-sizing: border-box;
+}
+
+.halamandua .page1 img{
+  width:500px;
+  height:400px;
+}
+.halamandua .page2{
+  font-family: arial;
+  font-size: 25px;
+  color:darkblue;
+  text-align: justify;
+}
+.halamandua{
+  background: linear-gradient(180deg,#fff8f2,#fffaf6); /* pake linear gradient biar tiga warna itu gradasi*/
+  padding: 60px 20px;
+  box-sizing: border-box;
+}
+.halamandua .page1{
+  background-color: transparent;
+  padding: 10px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.halamandua .page1 img{
+  width:60%;
+  max-width:  100%;
+  height: auto;
+  border-radius: 16px;
+}
+.halamandua .page2{
+  background: transparent;
+  padding: 10px 40px;
+  color:#a85738;
+}
+.halamantiga{
+  padding: 60px 20px;
+  background: white;
+}
+.menu-grid{
+  max-width:1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* buat ngatur jumlah dan ukuran kolom */
+  gap: 20px;
+}
+.donut-card{
+  background: white;
+  border-radius: 14px;
+  padding: 14px;
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.06);
+}
+.donut-card img{
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.halamanempat{
+  padding: 60px 20px;
+  background: linear-gradient(180deg,#fffaf6,#fff8f2);
+}
+
+.halaman-admin {
+  width: 400px;
+  height: 600px;
+  background-color: whitesmoke;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  margin: 20px auto;
+}
+.halaman-admin input{
+  padding: 8px;
+  margin-bottom: 10px; /* ngasih jarak ke teks yg bawah, semakin besar angka semakin mjauh jaraknya*/
+  border-radius: 6px;
+  border: 1px solid #ddd; /* ngasih garis tepi, bisa kasih warnya juga di garis tepi nya biar ga ketebelan */
+  width:100%;
+  padding: 7px;
+  box-sizing: border-box; 
+}
+
+.admin-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 10px;
+}
+
+footer {
+  background: #333;
+  color: black;
+  padding: 20px 0;
+  text-align: center;
+}
+
+
+.footer-social img {
+  width: 16px;   
+  height: 16px; 
+}
